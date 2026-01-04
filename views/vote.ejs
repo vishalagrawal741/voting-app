@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Vote</title>
+    </head>
+    <body>
+        <h2>Vote for your favorite candidate</h2>
+
+        <form action="/vote" method="POST">
+            <label>
+                <input type="radio" name="candidate" value="Marendra Nodi" required>
+                Marendra Nodi
+            </label><br><br>
+
+            <label>
+                <input type="radio" name="candidate" value="Gahul Hindustani" required>
+                Gahul Hindustani
+            </label><br><br>
+
+            <button type="submit">Submit Vote</button>
+
+
+        </form>
+
+        <p><a href="/results">View Results</a></p>
+        <p><a href="/logout">Logout</a></p>
+    </body>
+</html>
